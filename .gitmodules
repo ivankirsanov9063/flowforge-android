@@ -1,0 +1,3 @@
+[submodule "flowforge-plugins"]
+	path = flowforge-plugins
+	url = https://github.com/ivankirsanov9063/flowforge-plugins.git
