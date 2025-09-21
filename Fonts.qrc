@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/">
+    <file alias="icons/icon.png">assets/icons/icon.png</file>
+    <file alias="fonts/Inter-SemiBold.ttf">assets/fonts/Inter-SemiBold.ttf</file>
+  </qresource>
+</RCC>
